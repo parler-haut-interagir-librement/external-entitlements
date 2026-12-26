@@ -1,5 +1,7 @@
 # phil/external-entitlements
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/external-entitlements/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/external-entitlements)
+
 **Dated entitlements from supporter platforms, kept locally and reread from the platform; a supporter who cancels
 keeps the paid period. Patreon, Ko-fi, GitHub Sponsors and Open Collective adapters.**
 
@@ -35,6 +37,7 @@ The library holds no state of its own and reads no clock: the application gives 
 | `Patreon\PatreonWebhook`: the signature checked, the member event read | Implemented |
 | `Patreon\PatreonMembers`: every member of a campaign, page after page, from the API v2 | Implemented |
 | `Kofi\KofiWebhook` and `Kofi\KofiPayment`: the token checked, a subscription payment read as a month paid | Implemented |
+| `Contract\EmailMembers` and `HashedEmailMembers`: the member of a Ko-fi address, by its confirmed address | Implemented |
 | `GitHubSponsors\GitHubSponsorsWebhook` and `GitHubSponsors\GitHubSponsorship`: the signature checked, the sponsorship read | Implemented |
 | `GitHubSponsors\GitHubSponsors`: every active sponsor, page after page, from the GraphQL API | Implemented |
 | `OpenCollective\OpenCollectiveMembers`: every active recurring contributor, from the GraphQL API v2 | Implemented |

@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=1ee4f8bda93f34caa37e2c083223f927594d5c812de20753d76441dc38a26507 -->
+<!-- phil-dev source-sha256=e2a3b36c3b54124d026c38499185783ff5ce702b49258f59a08c5c1d5432f3fb -->
 # phil/external-entitlements
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/external-entitlements/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/external-entitlements)
 
 **Des droits datés venus des plateformes de soutien, gardés localement et relus auprès de la plateforme ; un soutien
 qui annule garde la période payée. Adaptateurs Patreon, Ko-fi, GitHub Sponsors et Open Collective.**
@@ -37,6 +39,7 @@ bibliothèque ne garde aucun état et ne lit aucune horloge : l'application lui 
 | `Patreon\PatreonWebhook` : la signature vérifiée, l'événement de membre lu | Implémenté |
 | `Patreon\PatreonMembers` : chaque membre d'une campagne, page après page, par l'API v2 | Implémenté |
 | `Kofi\KofiWebhook` et `Kofi\KofiPayment` : le jeton vérifié, un paiement d'abonnement lu comme un mois payé | Implémenté |
+| `Contract\EmailMembers` et `HashedEmailMembers` : le membre d'une adresse Ko-fi, par son adresse confirmée | Implémenté |
 | `GitHubSponsors\GitHubSponsorsWebhook` et `GitHubSponsors\GitHubSponsorship` : la signature vérifiée, la commandite lue | Implémenté |
 | `GitHubSponsors\GitHubSponsors` : chaque commanditaire actif, page après page, par l'API GraphQL | Implémenté |
 | `OpenCollective\OpenCollectiveMembers` : chaque contributeur récurrent actif, par l'API GraphQL v2 | Implémenté |
