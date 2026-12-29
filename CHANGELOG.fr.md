@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=8ff6b6b1a028f1365791b35a835db1969d3b72e592f1656ec2fa0f786252b22f -->
+<!-- phil-dev source-sha256=5250c52af69f48c0aa97927e4b611651d687addd4aa53e2c4c4a3845fa584f05 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `phil/external-entitlements` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2026-12-29
+
+### Corrigé
+
+- Un paiement livré en retard, ou deux fois, ne raccourcit plus une période déjà payée : un paiement Ko-fi de décembre
+  lu après celui de janvier coupait le mois de la personne. La fin la plus tardive est gardée, pour une adhésion échue ou
+  annulée de toute plateforme. Voir
+  [Comment une adhésion devient des droits](doc/fr/usage.md#comment-une-adhésion-devient-des-droits).
 
 ## 0.2.0-alpha - 2026-12-26
 
